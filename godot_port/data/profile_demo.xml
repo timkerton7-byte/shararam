@@ -1,0 +1,13 @@
+<root>
+  <user UserId="1" Name="Игрок" Level="1" UsualTickets="0" />
+  <user_avatar>
+    <item Id="56" IsBodyPart="1" LayerID="20" MediaResourceID="56" BodyPartId="2" BodyPartTypeId="3" Color="16768177" />
+    <item Id="58" IsBodyPart="1" LayerID="40" MediaResourceID="58" BodyPartId="12" BodyPartTypeId="6" Color="16768177" />
+    <item Id="85" IsBodyPart="1" LayerID="30" MediaResourceID="85" BodyPartId="56" BodyPartTypeId="7" />
+    <item Id="93" IsBodyPart="1" LayerID="26" MediaResourceID="93" BodyPartId="66" BodyPartTypeId="5" />
+    <item Id="98" IsBodyPart="1" LayerID="50" MediaResourceID="98" BodyPartId="73" BodyPartTypeId="8" />
+    <item Id="3414" IsBodyPart="0" LayerID="31" MediaResourceID="3414" />
+    <item Id="3736" IsBodyPart="0" LayerID="36" MediaResourceID="3736" />
+    <item Id="2598" IsBodyPart="0" LayerID="45" MediaResourceID="2598" />
+  </user_avatar>
+</root>

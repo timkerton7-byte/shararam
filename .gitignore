@@ -1,0 +1,54 @@
+# Большие исходники игры и сгенерированные ассеты
+files_all/
+extracted_all/
+extracted_v2/
+extracted_test/
+decompiled/
+decompiled_core/
+decomp_base_ruffle_live/
+decomp_base_swf/
+decomp/
+cache_*/
+live_swf/
+preview/
+strings/
+strings_utf8/
+site_js*/
+js/
+launcher_*/
+items_by_type/
+
+# Инструменты (JRE, FFDec, Godot) — ставятся локально
+tools/
+
+# Секреты и живые сессии
+cookie.txt
+cookies*.sqlite
+live_cookies.txt
+live_*.json
+live_*.xml
+live_*.html
+live_*.py
+live_*.log
+*_session.json
+session.py
+godot_port/data/cookie.txt
+godot_port/data/profile_sample.xml
+
+# Сгенерированные текстуры/звуки
+godot_port/assets/
+
+# Godot
+.godot/
+*.import
+export.cfg
+export_presets.cfg
+
+# Временное
+__pycache__/
+*.pyc
+*.log
+world_*.png
+avatar_*.png
+bg_crop.png
+test_render/

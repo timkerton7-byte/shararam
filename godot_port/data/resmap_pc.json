@@ -1,0 +1,17 @@
+{
+"1": "{Id:1,Name:\"$$\",Priority:0,Stackable:true,LockBehaviors:{BLWC:{IgnoreWindow:true}}}",
+"2": "{Id:2,Name:\"$SMP$\",Priority:0,Stackable:true,LockBehaviors:{BLWC:{IgnoreWindow:true}}}",
+"3": "{Id:3,Name:\"$SMP$CLUB\",Priority:0,Stackable:true,LockBehaviors:{BLWC:{}}}",
+"4": "{Id:4,Name:\"$SMP$PET\",Priority:0,Stackable:true,LockBehaviors:{BLWC:{}}}",
+"5": "{Id:5,Name:\"$SMP$BATTLE_STRATEGY\",Priority:0,Stackable:true,LockBehaviors:{BLWC:{}}}",
+"6": "{Id:6,Name:\"$SM$\",Priority:0,Stackable:true,LockBehaviors:{BLCS:{Filter:[\"LOCATION\",\"LOCATION_PS\"]},BLWC:{}}}",
+"7": "{Id:7,Name:\"$SM$CUTSCENE\",Priority:1000,Stackable:false,LockBehaviors:{BLCS:{Filter:[\"LOCATION\",\"LOCATION_PS\"]},BLWC:{}}}",
+"8": "{Id:8,Name:\"$SM$GIFT\",Priority:110,Stackable:true,LockBehaviors:{BLCS:{Filter:[\"LOCATION\",\"LOCATION_PS\",\"GAME\"]},BLWC:{}}}",
+"9": "{Id:9,Name:\"$SM$TUTORIAL\",Priority:1000,Stackable:false,LockBehaviors:{BLWC:{}}}",
+"10": "{Id:10,Name:\"$NNN$\",Priority:100,Stackable:true,LockBehaviors:{BLCS:{Filter:[\"LOCATION\"]},BLWC:{}}}",
+"11": "{Id:11,Name:\"$NNN$GIFTBOX\",Priority:100,Stackable:true,LockBehaviors:{BLCS:{Filter:[\"LOCATION\"]},BLV:{Locations:[85]},BLWC:{}}}",
+"12": "{Id:12,Name:\"$NNN$PET_POSITIVE_ENERGY\",Priority:100,Stackable:false,LockBehaviors:{BLCS:{Filter:[\"LOCATION\"]},BLWC:{}}}",
+"13": "{Id:13,Name:\"$NNN$LEVEL_CONGRATULATION\",Priority:100,Stackable:false,LockBehaviors:{BLCS:{Filter:[\"LOCATION\"]},BLWC:{}}}",
+"14": "{Id:14,Name:\"$NNN$LIMITCOUNT\",Priority:100,Stackable:true,LockBehaviors:{BLCS:{Filter:[CLIENT_STATE.LOCATION]},BLCLE:{},BLWC:{},BLVC:{VisitCount:1}}}",
+"15": "{Id:15,Name:\"$MQ$\",Priority:110,Stackable:true,LockBehaviors:{BLCS:{Filter:[\"LOCATION\"]},BLWC:{}}}"
+}
